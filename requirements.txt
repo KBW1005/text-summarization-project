@@ -1,7 +1,11 @@
+pandas
+numpy
+datasets
+rouge-score
+streamlit
 transformers
-torch
 sentencepiece
 protobuf
-pandas
-nltk
-rouge-score
+torch
+networkx
+scikit-learn
