@@ -1,0 +1,7 @@
+transformers
+torch
+sentencepiece
+protobuf
+pandas
+nltk
+rouge-score
