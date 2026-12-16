@@ -125,11 +125,4 @@ In either case, the tool should be treated as a drafting aid. The summaries are 
 - **Memory:** not measured reliably.
 - **Deployment:** the Streamlit demo may be too large for free hosting to run BART or Pegasus reliably.
 
-## 11. Next steps
 
-- Measure peak memory per article on the GPU, using `torch.cuda.max_memory_allocated()` after a model run.
-- Add a cache and measure its effect on repeat requests.
-- Measure DistilBART on CPU to replace the estimate in section 8.
-- Add 10 to 20 public policy documents and repeat the evaluation.
-- Get a second rater for the human ratings.
-- Tune BART and Pegasus separately.
